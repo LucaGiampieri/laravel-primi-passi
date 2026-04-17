@@ -16,15 +16,15 @@
     <ul class="d-flex justify-content-center list-unstyled gap-4 mt-4">
         
         <li>
-            <a class="btn btn-outline-primary px-4" href="/php">PHP</a>
+            <a class="btn btn-outline-primary px-4" href="{{route ("php")}}">PHP</a>
         </li>
 
         <li>
-            <a class="btn btn-outline-success px-4" href="/laravel">Laravel</a>
+            <a class="btn btn-outline-success px-4" href="{{route ("laravel")}}">Laravel</a>
         </li>
 
         <li>
-            <a class="btn btn-outline-dark px-4" href="/nothing">Nulla oggi</a>
+            <a class="btn btn-outline-dark px-4" href="{{route ("nothing")}}">Nulla oggi</a>
         </li>
 
     </ul>

@@ -12,7 +12,7 @@
         <h1>
             Bravo che oggi hai deciso di applicarti in Laravel, buon lavoro!
         </h1>
-        <a href="/" class="text-decoration-none text-dark fw-semibold link-primary">← Torna alla home</a>
+        <a href="{{route ("home")}}" class="text-decoration-none text-dark fw-semibold link-primary">← Torna alla home</a>
     </div>
 
 </body>
